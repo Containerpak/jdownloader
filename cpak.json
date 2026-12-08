@@ -4,7 +4,7 @@
   "name": "JDownloader",
   "description": "Manage direct downloads from many services.",
   "version": "2.0",
-  "image": "ghcr.io/containerpak/jdownloader@sha256:b421d5515e3c10543e179f97a5699e162008fd6922eac8c68c3a55599ad8af67",
+  "image": "ghcr.io/containerpak/jdownloader@sha256:aa0fc7cbf40acd762124035d0b5bce1253456a58d02dac34fc8a7092ae4ed48b",
   "runtime_sources": [
     {
       "name": "JDownloader.jar",
